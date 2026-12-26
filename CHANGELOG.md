@@ -2,6 +2,20 @@
 
 Ce s-a schimbat în joc, cu cele mai noi versiuni primele.
 
+## 0.99.2 (26 decembrie 2026)
+
+**Conturi**
+
+- ID-urile conturilor au fost renumerotate, în ordinea primei intrări pe server. Dacă îți știai ID-ul, verifică-l din nou sus, lângă nume. Personajul, banii și lucrurile tale au rămas la fel.
+
+**Facțiuni**
+
+- La intrarea în tură nu mai apare mesajul despre geantă. O găsești tot în inventar.
+
+**În oraș**
+
+- Magazinul de suveniruri, supermarketul non-stop și Moonstone Boutique au locuri noi pe hartă.
+
 ## 0.99.1 (26 decembrie 2026)
 
 **Reparat**
