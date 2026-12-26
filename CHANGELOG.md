@@ -12,7 +12,7 @@ Ce s-a schimbat în joc, cu cele mai noi versiuni primele.
 
 **Jafuri**
 
-- Poți jefui magazinele, barurile, amanetul și magazinele de haine. Ameninți vânzătorul cu arma, el pune banii pe tejghea, iar tu îi iei de acolo.
+- Poți jefui magazinele, barurile, amanetul, magazinele de suveniruri și cele de haine. Ameninți vânzătorul cu arma, el pune banii pe tejghea, iar tu îi iei de acolo.
 - Banii intră direct în numerarul tău, cel mult 6.000 RON pe oră.
 - Poliția este alertată imediat și primește locul jafului.
 
