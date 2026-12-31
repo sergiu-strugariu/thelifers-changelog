@@ -2,6 +2,198 @@
 
 Ce s-a schimbat pe server, de la prima versiune până azi, cu cele mai noi primele.
 
+## 0.99.74 (31 decembrie 2026)
+
+**Joburi**
+
+- Curierul, gunoierul, taxiul și barca au fost refăcute pas cu pas. Plățile, orele și nivelurile au rămas aceleași, iar pescarul nu s-a schimbat.
+- La fiecare loc de angajare stă un om cu care vorbești. Tot ce poți face apare pe butonul jocului, în dreapta jos.
+- **Curier:** pui comanda pe scuter, o iei la client și i-o dai în mână. Unele comenzi sunt fără contact: le lași la ușă și faci o poză.
+- **Gunoier:** camion de gunoi adevărat, cu benă. Ridici sacul, îl duci în mână și îl arunci în camion.
+- **Taxi:** clientul îți face semn din stradă și vine singur la mașină. Unul din trei are bagaj, pe care îl pui în portbagaj.
+- **Barcă:** pornești direct de la cârmă, cu lăzile în barcă, și le dai oamenilor care te așteaptă pe docuri.
+- Punctele de pe hartă sunt la stradă, unde ajungi cu mașina.
+
+**Jafuri**
+
+- Sunt vânzători în benzinării, magazine, amaneturi, bijuterii, baruri și multe alte localuri.
+- Îi ameninți cu arma, vânzătorul scoate banii din casă și îi pune pe tejghea, iar tu îi iei de acolo.
+- Poliția poate căuta în tabletă CNP-ul unui suspect și îi vede jafurile, cu pozele de pe camere.
+
+**Muzică**
+
+- Boxă în casă: pui un link de YouTube și îl aud toți cei din jur, de la aceeași secundă. O poți lua și cu tine.
+- Radioul din mașini merge la fel. Îl schimbă șoferul și cel din dreapta lui.
+
+**Locuințe**
+
+- Casa își păstrează decorul, același pentru toți. Proprietarul alege primul decor gratuit; după aceea, altul costă jumătate din prețul casei.
+- Chiriașul poate da o singură cheie, iar proprietarul cinci.
+
+**În oraș**
+
+- Magazinele, benzinăriile și magazinele de suveniruri vând apă, burger și telefon.
+- Armele nu mai cad pe jos când mori.
+- Obiectele puse de joc pe hartă și în clădiri nu se mai pot lua.
+
+**Reparat**
+
+- Ușa unei case nu se mai deschidea după ce plecai și te întorceai.
+- Mașinile personale își păstrează numărul de înmatriculare.
+
+**Lista completă**
+
+- Barca: tura incepe direct la carma, cu lazile deja in barca.
+- Daca jocul nu te asaza din prima la carma, dupa cateva secunde apare "Urca in barca", de pe mal.
+- Barca: marfa o duci la un om care asteapta pe un doc adevarat: 14 docuri din Key Lento, alese pe harta din satelit.
+- Omul sta pe loc, cu fata la tine, si face semn cu mana, ca la taxi, pana ajungi langa el. Daca il impinge ceva de pe doc, este pus inapoi.
+- La carma nu mai este niciun buton: opresti langa doc si cobori, iar barca se leaga singura. Cand te asezi la loc, se dezleaga.
+- Barca se preda tot de jos, de pe ponton.
+- Lazile stau pe puntea din fata a barcii, nu pe scaune. Locurile se masoara pe barca.
+- Lada i se da omului in mana: amandoi intind bratele, el o ia si o lasa pe punte.
+- Luatul si pusul lazilor, fara pauze: lada se misca odata cu mainile si ajunge lin la locul ei.
+- `/setore <id> <ore>`, numai pentru admini: pune orele jucate ale personajului, cele cerute de joburi. Totalul contului ramane neschimbat.
+- Joburi: punctele de pe harta sunt pe strada sau in parcarea din fata, unde se ajunge cu masina, chiar de la inceputul drumului. Alese unul cate unul pe harta din satelit: 24 pentru clienti, 22 pentru gunoi, 7 localuri si cele doua curse rare. Inainte erau in mijlocul cladirilor.
+- Omul asteapta pe trotuar, cand este unul langa punct.
+- Taxi: bagajul se ridica, se pune si se scoate din portbagaj fara pauze. Capota se misca odata cu mana, iar bagajul se culca in portbagaj si ramane acolo pana se inchide.
+- Bagajul sta drept in mana dreapta, prins de maner, cu latura lunga inainte. Nu se mai rasuceste.
+- Cine este deja cu fata la masina nu mai asteapta intoarcerea.
+- Taxi: clientul asteapta afara, langa adresa, pe partea din care vii. Inainte aparea in cladire, pentru ca jocul nu spune pe serverul nostru unde este drumul. La fel si clientii curierului, omul de la local si sacii de gunoi.
+- Semnul de pe harta sta exact la om si se muta dupa el.
+- Opresti pana la 20 m de client si vine singur la masina. Daca ajunge langa ea si nu deschide usa, urca oricum.
+- Gunoier: miscarea de carat a disparut. Mergi si alergi ca de obicei, cu sacul in mana stanga.
+- Sacii sunt mai mici si cu nodul la mijloc, ca sa stea chiar in mana, langa picior; se leagana putin la mers. Cei dinainte ajungeau pana la 1,3 m latime.
+- Gunoier, ridicatul: omul face un pas pana la sac, se apleaca, il apuca exact cand mainile ajung la el si il trece direct in mana stanga. Fara pauza de dupa.
+- Gunoier, aruncatul: isi ia avant, iar sacul pleaca din maini cand bratele sunt sus, zboara in arc si cade in bena. Daca esti prea departe, mai face un pas pana in fata ei.
+- Sacii aruncati raman in bena pana urci la volan.
+- Camionul primeste bena de gunoi din prima, fara sa treaca prin alte forme.
+- Curier: omul localului sta in fata cladirii, pe pamant. Inainte, unde punctul de pe harta cade in cladire, ajungea pe tejghea sau pe acoperis.
+- Langa omul de la care iei comanda nu mai apare "Cumpara, Food truck".
+- Gunoier: camionul este acum unul de gunoi, Rubble, cu bena de gunoi a jocului. Butonul si miscarile puse de noi pentru usi au disparut.
+- Gunoier: sacul atarna din mana stanga, prins de nod, cu miscarea jocului pentru saci de gunoi.
+- La curier, gunoier, taxi si barca, tot ce poti face apare numai pe butonul jocului, in dreapta jos. Banda cu Y a disparut.
+- Oamenii care te angajeaza si cei de la localuri stau cu bratele incrucisate, casca, se uita in jur (miscarile barmanilor din joc); cand vii la ei se intorc spre tine.
+- Curier: comanda ramane in mana pana o pui pe scuter, o iei de acolo la client, i-o dai in mana, iar el iti da banii. Unele comenzi sunt fara contact: le lasi la usa si faci o poza. Daca urci pe scuter cu punga in mana, merge cu tine.
+- Taxi: clientul iti face semn cand te vede. Unul din trei are bagaj: il pui in portbagaj si i-l dai la destinatie; daca nu cobori, dupa 25 de secunde se descurca singur. Pe drum vorbeste cu tine, se plange de viteza si de lovituri, iar aparatul numara.
+- Barca: la expres ai 75 de secunde in plus.
+- La fiecare loc de angajare sta din nou un om: curierat, salubritate, pescarie, taxi si barca. Se intoarce spre tine si te saluta cand vorbesti cu el.
+- La curier se vad din nou omul care iti da comanda si clientul caruia i-o dai in mana. La taxi se vede clientul care urca. Stau cu talpile pe pamant.
+- Jaf: vanzatorul ridica mainile, deschide casa de marcat, scoate banii unul cate unul, cu teancul in mana, ii pune pe tejghea, se da in spate si ramane cu mainile sus. Dureaza 9 secunde. La casele de marcat de tip 01 se vede si sertarul scos.
+- Magazinele, benzinariile si magazinele de suveniruri vand numai apa (5 RON), burger (14 RON) si telefon (350 RON). Se pun in inventar.
+- Pe harta, casa ta are o pictograma verde fara fundal turcoaz (`blip_ambient_house`), ca restul locurilor.
+- Radioul din masini: sageata stanga sau butoanele de radio ale jocului deschid aceeasi pagina de muzica. O schimba soferul si cel din dreapta lui; se aude in masina si, mai incet, in jurul ei. Radioul jocului ramane oprit.
+- La casetofon, butonul RADIO al jocului (sageata stanga) deschide pagina de muzica, si cu el in mana. Mesajul nostru cu E nu mai apare.
+- Boxa se poate lua cu tine: muzica merge cu casetofonul, iar ceilalti il vad in mana ta. Unde il lasi ramane, si dupa repornire. Numai cine are cheia casei il poate lua.
+- Radioul jocului din casetofon este oprit: se aude numai ce pun jucatorii.
+- Boxa din casa se aude din locul casetofonului la toti jucatorii din apropiere, si la cei de afara: mai incet cu departarea si prin pereti. Volumul se schimba lin cat te misti, iar casetofonul il vad si cei care trec pe langa casa.
+- Masinile personale isi pastreaza numarul TL. Cand vopseaua se punea mai tarziu de 20 de secunde, jocul redesena placuta cu numarul lui si nu o mai corecta nimeni; acum se pune la loc dupa fiecare vopsire si oricand se schimba.
+- Boxa in casa: cine are cheia pune un link de YouTube si alege volumul; toti cei din casa il aud de la aceeasi secunda, mai tare langa boxa.
+- La schimbarea decorului pleaca si cioburile, pamantul si lucrurile sparte ramase pe podea: ele nu mai erau ale niciunui set. Zona se curata ca in scripturile jocului, inainte sa vina setul nou.
+- Casa Primar are 12 decoruri; numai din ele se alege.
+- Jaful ca in poveste: vanzatorul ridica mainile, scoate banii din casa si ii pune pe tejghea (miscarile jocului), iar tu ii iei cu E. Banii raman pe tejghea 45 de secunde; toti cei din jur vad la fel.
+- Vanzatorii stau pe podea, nu in aer.
+- Vanzatori in magazinele jocului: benzinarii, alimentare, bauturi, bijuterii, amaneturi, haine, pantofi, arme, electronice, fast-food, cafenele, inghetata, frizerii, tatuaje, baruri. Apar la casa de marcat cand te apropii; restul hartii ramane gol.
+- Jaful lor: ii ameninti cu arma si primesti banii, dupa felul magazinului (150-3.000 RON). Se poate oricand; limita de 6.000 RON pe ora ramane.
+- Fiecare jaf tine minte CNP-ul hotului si cat a luat. Pe tableta politiei, la Istoric, se cauta CNP-ul celui oprit: apar jafurile lui, cu pozele de pe camere. Pozele raman la ultimele 100 de jafuri, CNP-ul la ultimele 1.000.
+- Eticheta armelor scapate pe jos (ON THE GROUND) nu mai apare: armele nu mai cad la moarte.
+- Obiectele puse de joc pe harta si in cladiri nu se mai pot lua: arme, munitie, truse, pastile, droguri, mancare, bijuterii, reviste. In magazine raman cele de pe rafturi. Ce pun serverul si jucatorii ramane.
+- Joburile cer orele aratate in telefon tuturor, si adminilor.
+- Decorul casei: jocul mobila casele la intamplare la fiecare incarcare. Acum casa isi pastreaza decorul, acelasi pentru toti.
+- Dupa cumparare, proprietarul alege primul decor gratuit, din pagina casei. Dupa aceea, alt decor costa jumatate din pretul casei. Cine sta in chirie nu il schimba.
+- Cine sta in chirie, de la oras sau de la un jucator, poate da o singura cheie. Cine a cumparat casa da tot cinci.
+- Usa unei case se deschide din nou dupa ce pleci si te intorci. Jocul primea incuierea cat usa nu era incarcata, iar descuierea nu mai pornea.
+
+## 0.99.40 (31 decembrie 2026)
+
+**Locuințe**
+
+- Poți cumpăra sau închiria o casă. Primele case sunt în Key Lento, de la 15.000 RON sau de la 250 RON pe săptămână. Pe hartă le vezi pe toate cele libere.
+- Intri și ieși pe ușa casei, pe jos. O încui și o descui cu E, din ambele părți.
+- Ai depozit de 150 kg, dulap pentru 60 de haine, seif de 250.000 RON și două locuri de mașini în plus. Unele case au și garaj.
+- Aplicația Locuințe din telefon: chei, invitații, chirie, vânzare și drumul până la casă. Tot de acolo alegi să apari acasă când intri pe server.
+- Îți poți vinde casa orașului sau unui jucător, ori o poți da în chirie, pe 7 zile.
+- Dacă pierzi casa, lucrurile tale te așteaptă la secția de poliție. Le iei după ce îi arăți buletinul polițistului.
+
+**Poliție**
+
+- Cu mandat de percheziție, polițistul poate intra într-o casă și poate confisca din depozit și din dulap.
+- Fila Bunuri, la sediu: ce este reținut și cui se predă.
+
+**Inventar**
+
+- Depozitul, dulapul și portbagajul se deschid lângă inventar și muți lucrurile cu mouse-ul.
+
+**Lista completă**
+
+- O usa incuiata nu se mai sparge cand alergi in ea: este si blocata, iar daca jocul o deschide totusi, se inchide la loc imediat.
+- Verificat: garajul merge si pentru cine sta in chirie, de la oras sau de la un jucator.
+- Reparat: garajul casei nu aparea daca era pus in cladirea casei. Acum merge si inauntru, pe jos si la volan.
+- La garaj, cu o masina care nu este cumparata, apare de ce nu se poate parca.
+- Scenele jocului (intamplari, misiuni, povesti) nu mai apar in case: scriptul lor este oprit si oamenii lor pleaca. In casele serverului dispare orice om pus de joc; in celelalte cladiri numai cei din scene, iar vanzatorii raman.
+- Casele au numere unul dupa altul, de la cea mai ieftina la cea mai scumpa, si nume dupa pret: Casuta, Casa, Vila, Resedinta.
+- Bunurile de la sectia de politie se ridica in cate drumuri este nevoie. Acordul politistului se da o singura data si nu mai expira: ramane si dupa deconectare sau repornirea serverului. Daca omul este dat afara din nou, trebuie un acord nou.
+- Politistul vede in fila Bunuri cine are deja acordul, iar omul il vede in telefon, la Locuinte.
+- In dulapul casei se pun numai haine, iar in depozit orice in afara de haine. Ce era pus altfel se poate lua. Ghiozdanele merg in depozit. Portbagajul primeste in continuare orice.
+- Cine este dat afara dintr-o casa (chirie neplatita sau incheiata, `/elibereazacasa`) isi gaseste lucrurile si banii din seif la sectia de politie, nu la usa. Primeste mesaj in telefon.
+- La sediul politiei este fila Bunuri: politistul in tura vede ce este retinut si preda bunurile numai celui care i-a aratat buletinul in ultimele 10 minute si este langa el. Fiecare predare ramane in jurnalul politiei.
+- La sediu, cine nu este membru nu mai vede filele membrilor.
+- Casele numai pe jos: se intra si se iese pe usile lor. Nimeni nu este mutat la usa cand se vinde casa sau pleaca gazda.
+- Cine este inauntru fara cheie poate numai descuia usa, ca sa iasa. Gazda ii deschide usa celui care suna. Politistul cu mandat si medicul chemat la cineva cazut descuie usa cu E.
+- Singura mutare ramasa este cea aleasa de jucator in telefon: "Apar aici cand intru pe server".
+- Depozitul, dulapul si portbagajul se deschid langa inventar, cu locuri, si se trage cu mouse-ul dintr-o parte in alta. Clic dreapta muta numai o parte, dublu clic muta obiectul. Locul ales in depozit se tine minte pe calculatorul jucatorului.
+- Banii trasi in depozit stau in seif. Hainele imbracate se pot trage direct in dulap, iar cele din dulap direct pe personaj.
+- Garaj la casa: il folosesc proprietarul si cei cu cheie, ca pe garajele din oras.
+- "Apar aici cand intru pe server" merge acum de fiecare data, nu numai dupa 10 minute de absenta.
+- Proprietarul isi poate da casa in chirie unui jucator, din telefon: CNP si suma pe 7 zile. Prima perioada se plateste la acceptare, urmatoarele se iau singure din banca. Banii ajung la proprietar, si daca era deconectat.
+- Dupa ce o cumperi sau o inchiriezi, E la usa o incuie si o descuie pe bune, din ambele parti, pentru toti jucatorii. Cat este libera, usa ramane descuiata.
+- Chiriasul isi poate cumpara casa si din pagina ei, dinauntru.
+- Harta arata fiecare casa care se poate cumpara acum. Dispare cand o cumpara sau o inchiriaza cineva si revine cand se elibereaza.
+- La usa, cu E, cumperi casa sau o inchiriezi pe 7 zile. Chiria urmatoare se ia singura din banca; dupa 3 zile fara bani, casa se elibereaza.
+- Depozit de 150 kg, dulap pentru 60 de haine si seif de 250.000 RON.
+- Aplicatia Locuinte in telefon: casele tale si cele libere, drumul pe harta, chei, invitatii, chirie, vanzare si aparitia acasa la intrare.
+- Politistul in tura intra si confisca din depozit si dulap numai cat proprietarul are un mandat de perchezitie activ. Seiful nu se deschide.
+- Admin: `/case`, `/adaugacasa`, `/mutacasa`, `/pretcasa`, `/stergecasa`, `/elibereazacasa`, `/casapunct`.
+- Limita de 6.000 RON pe ora la jaf si la banii gasiti nu mai o ia de la capat la repornire.
+- `/mute` ramane si dupa reconectare si dupa repornire, pana la `/unmute`.
+- Bradul: luminile nu se mai cer cand tot bradul este in spatele camerei, iar pagina tombolei primeste mesaj numai cand se schimba ceva. Arata la fel.
+- Telefonul: ultimele apeluri si mesaje se citesc direct din indecsi, nu din tot istoricul numarului. Listele sunt aceleasi.
+
+## 0.99.26 (26-30 decembrie 2026)
+
+**Crăciun**
+
+- Brad cu lumini, cadouri și oameni de zăpadă în oraș, cu semn pe hartă.
+- Tombolă gratuită la brad: te înscrii cu E sau cu `/tombola`, un bilet de cont. Ai nevoie de 2 ore jucate în ultimele 7 zile. Premiile intră în bancă, chiar dacă nu ești conectat.
+
+**Bani**
+
+- Bonusuri temporare la joburi și la salariu. Le vezi sub bani, cu procentul și timpul rămas.
+- Primești salariu și la joburile civile, după fiecare oră de tură.
+- Cine este într-o facțiune nu mai poate avea și job civil.
+
+**Reparat**
+
+- Personajele feminine țineau telefonul cu animația masculină.
+
+**Lista completă**
+
+- `/repeate 6h` repeta automat tombola pana la `/repeate opreste` sau `/craciun opreste`. Runda deja deschisa isi pastreaza inscrierile si termenul; fiecare runda noua incepe cu bilete noi.
+- Timpul ramas la tombola apare in zile, ore si minute, de exemplu `1z 6h 30m` sau `5h 45m`. In ultimul minut apare `sub 1m`.
+- Payday boost accepta durata optionala: `/paydayboost 30 7d` mareste repetat salariile orare, iar comanda fara durata pastreaza bonusul unic. Job boost ramane separat pentru curse si vanzari. HUD discret sub bani, cu tip, procent si timp ramas, inclusiv ambele boosturi.
+- Salariile de factiune vin dupa 60 de minute de tura. Joburile civile primesc salariu suplimentar dupa o ora de tura eligibila, nu se numara timpul offline, fara tura, AFK sau in factiune.
+- Tombola cere 2 ore jucate pe cont in ultimele 7 zile.
+- Scos covorul de la baza bradului. Sunt doi oameni de zapada, asezati simetric in stanga si dreapta; felinarele si cadourile isi pastreaza pozitiile.
+- Blip verde de cadou, marit, cu numele „Eveniment de Craciun - Tombola”, pe harta si minimapa. Urmareste mutarea evenimentului.
+- Bradul are 72 de becuri multicolore, iar la baza lui sunt cadouri, oameni de zapada si felinare.
+- `/craciun pozitie` muta evenimentul si in timpul inscrierilor, cu toate decoratiunile si locul de inscriere. Pastreaza biletele, premiile si timpul ramas. Accepta optional coordonate X Y Z si rotatie: `/craciun pozitie -2853.1 -6338.2 4.2 90`.
+- `/paydayboost 30`: +30% o singura data la urmatoarea plata de job sau salariu de factiune, pentru conturile conectate cu personaj activ. `/paydayboost 0` anuleaza bonusurile nefolosite.
+- `/jobboost 30 1h30m`: +30% temporar la toate joburile civile, inclusiv curier, gunoier, taxi, barca si pestele vandut. Timp personalizat; `/jobboost 0` il opreste. Bonusurile si expirarea se pastreaza dupa restart.
+- Membrii unei factiuni nu mai pot avea un job civil, nici in afara turei. Tura civila se inchide la intrarea in factiune; nivelurile raman.
+- Brad nativ cu lumini si tombola gratuita de Craciun: `/craciun pozitie`, `/craciun premii 5000 3000 1000`, `/craciun porneste 1h`, `/craciun extrage`, `/craciun opreste`. Inscriere cu E la brad sau `/tombola`, un bilet pe cont. Extragere automata si premii in banca, pastrate si pentru cei deconectati.
+- Anunturile de restart nu mai apar in chat. Ramane anuntul din interfata, iar o repornire nereusita se noteaza in consola.
+- Telefonul deschis foloseste o postura nativa mai dreapta, cu telefonul tinut mai sus, pentru personaje masculine si feminine. Animatia ramane numai pe partea de sus a corpului, cu mersul liber.
+- Reparat: personajele feminine primeau tot animatia masculina de telefon.
+
 ## 0.99.2 (26 decembrie 2026)
 
 **Conturi**
